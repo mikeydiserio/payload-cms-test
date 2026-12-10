@@ -1,0 +1,26 @@
+{
+  "name": "payload-cms-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter \"./apps/*\" dev",
+    "dev:intowork": "pnpm --filter intowork-demo dev",
+    "dev:interact": "pnpm --filter interact-demo dev",
+    "build": "pnpm -r --filter \"./apps/*\" build",
+    "typecheck": "pnpm -r --filter \"./apps/*\" typecheck",
+    "lint": "pnpm -r --filter \"./apps/*\" lint",
+    "seed:intowork": "pnpm --filter intowork-demo seed",
+    "seed:interact": "pnpm --filter interact-demo seed",
+    "generate:types": "pnpm --filter intowork-demo generate:types",
+    "test": "pnpm --filter intowork-demo test"
+  },
+  "engines": {
+    "node": "^22.23.5 || ^24.22.3 || >=26.13.1",
+    "pnpm": "^9 || ^10 || ^11"
+  },
+  "devDependencies": {
+    "eslint": "10.16.0",
+    "vitest": "4.0.18"
+  }
+}
